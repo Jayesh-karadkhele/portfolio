@@ -8,8 +8,18 @@ import { Mail, MapPin } from "lucide-react";
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 relative bg-background bg-vivid-orbs border-t border-white/5 overflow-hidden">
+    <section id="contact" className="py-24 relative bg-[#0a0a0a] border-t border-white/5 overflow-hidden">
+      {/* Network/Grid Background */}
+      <div 
+        className="absolute inset-0 opacity-[0.08] mix-blend-overlay bg-cover bg-center brightness-150"
+        style={{ backgroundImage: 'url("/images/tech-bg.png")' }}
+      ></div>
+      
+      {/* Dot Grid Layer */}
+      <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none"></div>
+
       <div className="container px-4 md:px-8 lg:px-12 mx-auto relative z-10">
+      
         <div className="max-w-4xl mx-auto text-center mb-20">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}

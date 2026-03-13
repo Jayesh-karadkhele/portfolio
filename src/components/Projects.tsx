@@ -54,8 +54,15 @@ export default function Projects() {
   );
 
   return (
-    <section id="projects" className="py-32 relative bg-background bg-projects-stripes overflow-hidden border-t border-white/5">
+    <section id="projects" className="py-32 relative bg-[#0a0a0a] overflow-hidden border-t border-white/5">
+      {/* Watermark Tech Background */}
+      <div 
+        className="absolute inset-0 opacity-[0.05] mix-blend-lighten bg-cover bg-fixed bg-center"
+        style={{ backgroundImage: 'url("/images/about-tech.png")' }}
+      ></div>
+
       <div className="absolute inset-0 pointer-events-none">
+      
         <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-[120px]" />
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-500/10 rounded-full blur-[120px]" />
       </div>

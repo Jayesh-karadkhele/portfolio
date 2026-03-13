@@ -78,8 +78,15 @@ export default function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-24 relative bg-background bg-vivid-orbs border-t border-white/5 overflow-hidden">
+    <section id="experience" className="py-24 relative bg-[#0a0a0a] border-t border-white/5 overflow-hidden">
+      {/* Circuit/Node Background */}
+      <div 
+        className="absolute inset-0 opacity-[0.07] mix-blend-screen bg-contain bg-center opacity-40 rotate-180"
+        style={{ backgroundImage: 'url("/images/skills-pattern.png")' }}
+      ></div>
+      
       <div className="container px-4 md:px-8 lg:px-12 mx-auto relative z-10">
+      
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

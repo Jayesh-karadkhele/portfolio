@@ -47,19 +47,37 @@ export default function About() {
           />
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
-          <div className="space-y-8">
-            <div className="glass p-10 rounded-3xl border-white/10 text-gray-300">
-              <p className="text-xl leading-relaxed mb-8">
-                I am an Information Technology graduate with strong knowledge in Java, SQL, HTML, CSS, and JavaScript. I am passionate about building scalable software, solving complex problems, and continuously learning new technologies.
-              </p>
-              <p className="text-lg text-gray-500 leading-relaxed italic">
-                Whether it's optimizing algorithms, designing user-friendly interfaces, or architecting robust backend systems, I thrive on turning complex requirements into elegant solutions.
-              </p>
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+          <div className="lg:col-span-12 space-y-12">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="relative group overflow-hidden rounded-3xl aspect-[4/5] md:aspect-auto md:h-[500px]">
+                <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500 z-10" />
+                <img 
+                  src="/images/about-tech.png" 
+                  alt="Jayesh Tech" 
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 border-2 border-white/5 rounded-3xl z-20 pointer-events-none" />
+                {/* Visual Accent */}
+                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/20 blur-3xl rounded-full z-0 group-hover:bg-primary/30 transition-all duration-500" />
+              </div>
+
+              <div className="space-y-8">
+                <div className="glass p-10 rounded-3xl border-white/10 text-gray-300">
+                  <p className="text-xl leading-relaxed mb-8">
+                    I am an Information Technology graduate with strong knowledge in Java, SQL, HTML, CSS, and JavaScript. I am passionate about building scalable software, solving complex problems, and continuously learning new technologies.
+                  </p>
+                  <p className="text-lg text-gray-500 leading-relaxed italic border-l-4 border-primary/30 pl-6">
+                    Whether it's optimizing algorithms, designing user-friendly interfaces, or architecting robust backend systems, I thrive on turning complex requirements into elegant solutions.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
+        </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div className="mt-20">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {features.map((feature, index) => (
               <div
                 key={index}

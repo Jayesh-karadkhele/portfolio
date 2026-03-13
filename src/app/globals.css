@@ -144,4 +144,12 @@
     background: radial-gradient(circle at 30% 30%, rgba(59, 130, 246, 0.05) 0%, transparent 60%),
                 radial-gradient(circle at 70% 70%, rgba(168, 85, 247, 0.05) 0%, transparent 60%);
   }
+
+  @keyframes scan {
+    from { transform: translateY(-100%); }
+    to { transform: translateY(1000%); }
+  }
+  .animate-scan {
+    animation: scan 10s linear infinite;
+  }
 }

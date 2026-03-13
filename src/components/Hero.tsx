@@ -65,9 +65,18 @@ export default function Hero() {
                View Projects <ArrowRight className="w-5 h-5" />
             </Button>
           </a>
-          <Button size="lg" variant="outline" className="rounded-full border-white/20 hover:bg-white/5 px-8 h-14 text-base font-bold backdrop-blur-sm flex gap-2">
-             Download Resume <Download className="w-5 h-5" />
-          </Button>
+          <div className="flex gap-2">
+            <a href="/Jayesh_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <Button size="lg" variant="outline" className="rounded-l-full border-white/20 hover:bg-white/5 pl-8 pr-6 h-14 text-base font-bold backdrop-blur-sm flex gap-2 border-r-0">
+                 Resume <ArrowRight className="w-4 h-4" />
+              </Button>
+            </a>
+            <a href="/Jayesh_Resume.pdf" download="Jayesh_Resume.pdf">
+              <Button size="lg" variant="outline" className="rounded-r-full border-white/20 hover:bg-white/5 pl-4 pr-6 h-14 text-base font-bold backdrop-blur-sm flex items-center justify-center">
+                 <Download className="w-5 h-5" />
+              </Button>
+            </a>
+          </div>
           <a href="#contact">
             <Button size="lg" variant="outline" className="rounded-full border-white/20 hover:bg-white/5 px-8 h-14 text-base font-bold backdrop-blur-sm flex gap-2">
                Contact Me <Mail className="w-5 h-5" />

@@ -19,7 +19,16 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 relative bg-background bg-skills-mesh border-t border-white/5">
+    <section id="skills" className="py-24 relative bg-[#0a0a0a] border-t border-white/5 overflow-hidden">
+      {/* Background Image Pattern */}
+      <div 
+        className="absolute inset-0 opacity-[0.1] mix-blend-screen bg-cover bg-fixed bg-center bg-no-repeat"
+        style={{ backgroundImage: 'url("/images/skills-pattern.png")' }}
+      ></div>
+      
+      {/* Dark Gradient Overlay for the pattern */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a] via-transparent to-[#0a0a0a]"></div>
+      
       <div className="container px-4 md:px-8 lg:px-12 mx-auto relative z-10">
         <motion.div 
           initial={{ opacity: 0, y: 30 }}

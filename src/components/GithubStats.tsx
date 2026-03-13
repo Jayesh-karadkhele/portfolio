@@ -39,8 +39,18 @@ export default function GithubActivity() {
   ];
 
   return (
-    <section id="github" className="py-24 relative bg-background bg-vivid-orbs border-t border-white/5 overflow-hidden">
+    <section id="github" className="py-24 relative bg-[#0a0a0a] border-t border-white/5 overflow-hidden text-white">
+      {/* Visual Background */}
+      <div 
+        className="absolute inset-0 opacity-[0.1] mix-blend-screen scale-110 rotate-12 bg-cover bg-center grayscale"
+        style={{ backgroundImage: 'url("/images/tech-bg.png")' }}
+      ></div>
+      
+      {/* Scanning Line Effect */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent_0%,rgba(255,255,255,0.02)_50%,transparent_100%)] bg-[length:100%_4px] animate-scan pointer-events-none"></div>
+
       <div className="container px-4 md:px-8 lg:px-12 mx-auto relative z-10">
+      
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
